@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build DH-SS-Salt",
+            "type": "shell",
+            "command": "cl",
+            "args": [
+                "dh_ss_salt.cpp",
+                "/EHsc",
+                "/I", "D:\\OpenSSL-Win64\\include",
+                "/link",
+                "/LIBPATH:D:\\OpenSSL-Win64\\lib",
+                "libcrypto.lib",
+                "libssl.lib",
+                "ws2_32.lib",
+                "/OUT:dh_ss_salt.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"]
+        }
+    ]
+}
